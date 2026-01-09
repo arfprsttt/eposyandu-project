@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">EposyanduTA</string>
+    <string name="field_cant_be_empty_error">Data tidak boleh kosong</string>
+    <string name="email_must_valid">Email harus valid</string>
+    <string name="lessthan16"><![CDATA[<16]]></string>
+    <string name="morethan40"><![CDATA[>40]]></string>
+    <string name="hapus">Hapus</string>
+    <string name="edit">Edit</string>
+    <string-array name="jenis_kelamin">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+</resources>

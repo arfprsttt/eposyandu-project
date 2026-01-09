@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:background="@drawable/background_login_daftar"
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        >
+        <LinearLayout
+            android:id="@+id/login_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/logincontainer"
+            android:layout_centerInParent="true"
+            android:layout_margin="16dp"
+            android:padding="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:id="@+id/text_login"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daftar"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal"
+                android:textSize="28sp"
+                android:textColor="@android:color/white"/>
+
+            <TextView
+                android:id="@+id/text_namalengkap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Lengkap"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+
+            <!-- Email Field -->
+            <EditText
+                android:id="@+id/editTextNama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Lengkap"
+                android:maxLength="100"
+                android:inputType="text"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <TextView
+                android:id="@+id/text_emailreg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Email"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:padding="16dp"
+                android:maxLength="255"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+            <TextView
+                android:id="@+id/text_passwordreg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Password"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:maxLength="255"
+                android:inputType="textPassword"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+            <TextView
+                android:id="@+id/text_tgllahir"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Tanggal Lahir"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextTgl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tanggal Lahir"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+            <TextView
+                android:id="@+id/text_nohp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Nomor Telepon"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextHP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nomor Telepon"
+                android:inputType="phone"
+                android:maxLength="15"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+            <TextView
+                android:id="@+id/text_pekerjaan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Pekerjaan"
+                android:textSize="18sp"
+                android:maxLength="100"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextPekerjaan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Pekerjaan"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+            <TextView
+                android:id="@+id/text_alamat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Alamat"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"/>
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextAlamat"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Alamat"
+                android:inputType="textMultiLine"
+                android:gravity="top"
+                android:padding="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Login Button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/buttonstyle"
+                android:layout_marginTop="32dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp"
+                android:paddingBottom="24dp"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sudah Punya Akun?"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvKeLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="7dp"
+                    android:clickable="true"
+                    android:text="Login"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

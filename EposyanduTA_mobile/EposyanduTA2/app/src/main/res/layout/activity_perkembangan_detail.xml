@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/grey_blue"
+    android:layout_height="match_parent">
+
+    <!-- Action Bar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/blue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <!-- Tombol Kembali -->
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Kembali"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:src="@drawable/baseline_arrow_back_24"
+            tools:ignore="TouchTargetSizeCheck"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="20dp" />
+
+        <!-- Nama Menu -->
+        <TextView
+            android:id="@+id/text_view_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Catatan Perkembangan"
+            android:textAllCaps="true"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:layout_gravity="center"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        android:layout_height="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:paddingBottom="22dp"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/perkembanganLayout"
+                android:layout_width="match_parent"
+                android:paddingBottom="24dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_margin="8dp"
+                android:background="@drawable/white_bg_16">
+                <TextView
+                    android:id="@+id/tvHeaderBMI"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:text="grafik perkembangan"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:layout_margin="12dp"
+                    />
+
+                <TextView
+                    android:id="@+id/anakHeader"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/tvHeaderBMI"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="@id/guideLineHalf"
+                    android:text="Nama :"
+                    android:textSize="12sp"
+                    android:textColor="@color/grey"
+                    android:layout_margin="16dp"
+                    />
+
+                <TextView
+                    android:id="@+id/tvAnak"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/anakHeader"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="@id/guideLineHalf"
+                    tools:text="ABCD"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="4dp"
+                    />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guideLineHalf"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.5"
+                    />
+
+                <TextView
+                    android:id="@+id/lahirHeader"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/tvHeaderBMI"
+                    app:layout_constraintStart_toStartOf="@id/guideLineHalf"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:text="Lahir :"
+                    android:textSize="12sp"
+                    android:textColor="@color/grey"
+                    android:layout_margin="16dp"
+                    />
+
+                <TextView
+                    android:id="@+id/tvTanggalLahir"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@id/anakHeader"
+                    app:layout_constraintStart_toStartOf="@id/guideLineHalf"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    tools:text="22 Mei 2024"
+                    android:textColor="@color/black"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="4dp"
+                    />
+
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/perkembanganGraph"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    android:layout_margin="16dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvTanggalLahir" />
+
+                <ImageView
+                    android:id="@+id/ivLineOne"
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    app:layout_constraintTop_toBottomOf="@id/perkembanganGraph"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:src="@color/grey_blue"
+                    android:layout_marginTop="16dp"
+                    />
+
+
+                <TextView
+                    android:id="@+id/riwayatHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:text="riwayat perkembangan"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ivLineOne"
+                    android:layout_margin="12dp"
+                    />
+                <TextView
+                    android:id="@+id/riwayatStunting"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="center"
+                    android:text="Anak Anda : "
+                    android:textAllCaps="true"
+                    android:textSize="12sp"
+                    android:textColor="@color/red"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/riwayatHeader"
+                    android:layout_margin="12dp"
+                    />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/tableHeaderLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    android:layout_marginTop="16dp"
+                    app:layout_constraintTop_toBottomOf="@id/riwayatStunting">
+
+                    <androidx.constraintlayout.widget.Guideline
+                        android:id="@+id/guideLineOne"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintGuide_percent="0.1666"
+                        />
+
+                    <androidx.constraintlayout.widget.Guideline
+                        android:id="@+id/guideLineTwo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintGuide_percent="0.3333"
+                        />
+
+                    <androidx.constraintlayout.widget.Guideline
+                        android:id="@+id/guideLineThree"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintGuide_percent="0.5"
+                        />
+
+                    <androidx.constraintlayout.widget.Guideline
+                        android:id="@+id/guideLineFour"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintGuide_percent="0.6666"
+                        />
+
+                    <androidx.constraintlayout.widget.Guideline
+                        android:id="@+id/guideLineFive"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        app:layout_constraintGuide_percent="0.8333"
+                        />
+
+                    <ImageView
+                        android:id="@+id/topLine"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:src="@color/grey"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="@id/guideLineOne"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Tanggal"
+                        android:textStyle="bold"
+                        android:layout_margin="2dp"
+                        android:paddingTop="4dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:paddingBottom="4dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="@id/guideLineOne"
+                        app:layout_constraintEnd_toEndOf="@id/guideLineTwo"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Usia"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:paddingBottom="4dp"
+                        android:layout_margin="2dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="@id/guideLineTwo"
+                        app:layout_constraintEnd_toEndOf="@id/guideLineThree"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Berat (kg)"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:layout_margin="2dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="@id/guideLineThree"
+                        app:layout_constraintEnd_toEndOf="@id/guideLineFour"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Tinggi (cm)"
+                        android:textStyle="bold"
+                        android:layout_margin="2dp"
+                        android:paddingTop="4dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:paddingBottom="4dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="@id/guideLineFour"
+                        app:layout_constraintEnd_toEndOf="@id/guideLineFive"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Lingkar Kepala"
+                        android:textStyle="bold"
+                        android:layout_margin="2dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintStart_toStartOf="@id/guideLineFive"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:text="Status Stunting"
+                        android:textStyle="bold"
+                        android:layout_margin="2dp"
+                        android:textColor="@color/grey"
+                        android:textSize="12sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:gravity="center"
+                        />
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        android:src="@color/grey"
+                        />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvPerkembangan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    tools:itemCount="7"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    tools:listitem="@layout/item_table_perkembangan"
+                    app:layout_constraintTop_toBottomOf="@id/tableHeaderLayout"
+                    />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
